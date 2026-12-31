@@ -1,0 +1,55 @@
+
+import heapq
+
+def ucs(graph, start, goal):
+
+    queue = [(0, start, [start])]
+    visited = set()
+
+    while queue:
+
+        cost, city, path = heapq.heappop(queue)
+
+        if city == goal:
+            return cost, path
+
+        if city not in visited:
+            visited.add(city)
+
+            for neighbour, distance in graph[city].items():
+
+                if neighbour not in visited:
+                    new_cost = cost + distance
+                    new_path = path + [neighbour]
+
+                    heapq.heappush(
+                        queue,
+                        (new_cost, neighbour, new_path)
+                    )
+
+    return None, None
+
+
+graph = {
+    'A': {'B': 2, 'C': 4},
+    'B': {'A': 2, 'D': 7, 'E': 3},
+    'C': {'A': 4, 'E': 1},
+    'D': {'B': 7, 'F': 2},
+    'E': {'B': 3, 'C': 1, 'F': 5},
+    'F': {'D': 2, 'E': 5}
+}
+
+start = input("Enter starting city: ").upper()
+goal = input("Enter destination city: ").upper()
+
+if start not in graph or goal not in graph:
+    print("Invalid city")
+
+else:
+    cost, path = ucs(graph, start, goal)
+
+    if path:
+        print("Minimum Cost Path:", " -> ".join(path))
+        print("Total Cost:", cost)
+    else:
+        print("No path found")
