@@ -1,0 +1,53 @@
+
+from collections import deque
+
+environment = {
+    'A': ['B', 'C'],
+    'B': ['A', 'D'],
+    'C': ['A', 'E'],
+    'D': ['B', 'F'],
+    'E': ['C', 'F'],
+    'F': ['D', 'E']
+}
+
+blocked = ['D']
+
+start = 'A'
+goal = 'F'
+
+visited = set()
+knowledge = {}
+queue = deque([start])
+
+print("PARTIALLY OBSERVABLE SEARCH AGENT")
+
+while queue:
+
+    current = queue.popleft()
+
+    if current in visited:
+        continue
+
+    visited.add(current)
+
+    print("\nAgent is at:", current)
+
+    # Observe neighbouring locations
+    knowledge[current] = environment[current]
+
+    print("Observed locations:", environment[current])
+
+    if current == goal:
+        print("Goal Found:", goal)
+        break
+
+    for neighbour in environment[current]:
+
+        if neighbour not in visited and neighbour not in blocked:
+            print("Moving towards:", neighbour)
+            queue.append(neighbour)
+
+else:
+    print("Goal not found")
+
+print("\nKnown Locations:", visited)
