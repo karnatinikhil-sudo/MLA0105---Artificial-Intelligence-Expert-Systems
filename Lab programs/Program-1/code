@@ -1,0 +1,69 @@
+Experiment 1: Smart Home Intelligent Agent
+Aim: To design an intelligent agent for a smart home environment that perceives environmental conditions and performs appropriate actions.
+
+Algorithm:
+1. Start the program.
+2. Get temperature, light and motion details.
+3. Check environmental conditions.
+4. Turn ON/OFF lights and fans based on conditions.
+5. Detect smoke and gas leakage.
+6. Display appropriate actions.
+Python Program:
+
+print("SMART HOME INTELLIGENT AGENT")
+
+temperature = float(input("Enter temperature: "))
+light = input("Is room dark? (yes/no): ").lower()
+motion = input("Is person present? (yes/no): ").lower()
+smoke = input("Is smoke detected? (yes/no): ").lower()
+gas = input("Is gas leakage detected? (yes/no): ").lower()
+
+print("\n--- AGENT ACTIONS ---")
+
+if smoke == "yes":
+    print("Fire Alarm ON")
+
+if gas == "yes":
+    print("Gas Alarm ON")
+
+if motion == "yes":
+    print("Person Detected")
+
+    if light == "yes":
+        print("Light ON")
+    else:
+        print("Light OFF")
+
+    if temperature > 35:
+        print("AC ON")
+    elif temperature > 30:
+        print("Fan ON")
+    else:
+        print("Temperature Comfortable")
+
+else:
+    print("No Person Detected")
+    print("Light OFF")
+    print("Fan OFF")
+    print("AC OFF")
+
+print("Smart Home Monitoring Completed")
+
+
+
+Sample Output:
+SMART HOME INTELLIGENT AGENT
+Enter temperature: 32
+Is room dark? (yes/no): yes
+Is person present? (yes/no): yes
+Is smoke detected? (yes/no): no
+Is gas leakage detected? (yes/no): no
+
+--- AGENT ACTIONS ---
+Person Detected
+Light ON
+Fan ON
+Smart Home Monitoring Completed
+
+
+Result: The smart home intelligent agent successfully detects environmental conditions and performs appropriate actions.
