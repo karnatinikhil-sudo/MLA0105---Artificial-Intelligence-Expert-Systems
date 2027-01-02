@@ -1,0 +1,50 @@
+ASSIGNMENT 1: INTELLIGENT AGENT FOR AN EMERGENCY HOSPITAL
+
+Name        : Nikhil K
+Register No : 192525307
+Course      : MLA0105 - Artificial Intelligence and Expert Systems
+Slot        : C
+
+OVERVIEW
+An autonomous robot delivers medicines, laboratory samples and
+emergency supplies. It must meet deadlines, stay safe and respond
+to changing conditions.
+
+CONTENTS
+  Task 1 : Agent specification and PEAS
+           Performance measures; rational vs successful action
+  Task 2 : Environment is partially observable, stochastic,
+           sequential, dynamic, continuous and multi-agent
+           Trade-offs: time vs safety, time vs energy
+  Task 3 : Compares four agent strategies
+           Selected: model-based, utility-based agent
+  Task 4 : Problem formulation, architecture diagram and A*
+           search with replanning
+  Task 5 : Scenario tests, evaluation, limitations and ethics
+
+HOW TO RUN
+  Requirements : Python 3.12.3, standard library only
+  Task 4       : python3 agent.py
+  Task 5       : python3 test5.py
+
+TASK 4 RESULTS (A*, link values are times)
+  Normal                      : 65 s
+  Elevator fails              : 95 s
+  Elevator and corridor fail  : 140 s
+  No safe route               : stops and calls staff
+
+TASK 5 RESULTS (uniform-cost search, link values are distances)
+  Case            Time       Outcome
+  Normal          81.2 s     on time
+  Obstacle        118.8 s    replanned, on time
+  Urgent          54.2 s     on time
+  All closed      16.7 s     stopped, calls staff
+
+LIMITATIONS
+Small map, scripted faults and assumed values. Moving people,
+sensor delay and battery level are not simulated. The code does
+not model lift uncertainty.
+
+REFERENCE
+Russell, S. and Norvig, P. (2021). Artificial Intelligence: A Modern
+Approach, 4th ed., Pearson. Chapter 2.
