@@ -1,0 +1,63 @@
+Experiment 9: Greedy Best-First Search
+
+import heapq
+
+def greedy_search(graph, heuristic, start, goal):
+
+    queue = [(heuristic[start], start, [start])]
+    visited = set()
+
+    while queue:
+
+        h, city, path = heapq.heappop(queue)
+
+        if city == goal:
+            return path
+
+        if city not in visited:
+            visited.add(city)
+
+            for neighbour in graph[city]:
+
+                if neighbour not in visited:
+                    heapq.heappush(
+                        queue,
+                        (heuristic[neighbour],
+                         neighbour,
+                         path + [neighbour])
+                    )
+
+    return None
+
+
+graph = {
+    'A': ['B', 'C'],
+    'B': ['D', 'E'],
+    'C': ['F'],
+    'D': [],
+    'E': ['F'],
+    'F': []
+}
+
+heuristic = {
+    'A': 6,
+    'B': 4,
+    'C': 2,
+    'D': 5,
+    'E': 3,
+    'F': 0
+}
+
+start = input("Enter starting city: ").upper()
+goal = input("Enter destination city: ").upper()
+
+if start not in graph or goal not in graph:
+    print("Invalid city")
+else:
+    path = greedy_search(graph, heuristic, start, goal)
+
+    if path:
+        print("Greedy Best-First Search Path:")
+        print(" -> ".join(path))
+    else:
+        print("Path not found")
