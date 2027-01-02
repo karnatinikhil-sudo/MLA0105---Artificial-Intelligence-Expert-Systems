@@ -1,0 +1,90 @@
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS
+LIST OF LAB EXPERIMENTS
+Programme: B.E / B.Tech
+Course Code: MLA01
+Course Name: ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS
+Exp. No. Practical / Implementation
+1 Design an intelligent agent for a smart home environment that perceives environmental conditions and
+performs appropriate actions.
+2 Develop a solution for a water distribution problem using the Water Jug Problem and state-space search.
+3 Simulate the Monkey and Banana Problem to determine the sequence of actions required for the monkey
+to obtain the bananas.
+4 Develop a recursive solution for the Towers of Hanoi puzzle to move disks between towers following the
+given constraints.
+5 Implement BFS to find the shortest path between locations in an unweighted city road network.
+6 Implement DFS to explore connected locations in a network or maze.
+7 Develop a search agent for a partially observable environment where some information about the current
+state is unavailable.
+8 Implement UCS to identify the minimum-cost route between two cities in a weighted road network.
+9 Implement Greedy Best-First Search to find a route to a destination using estimated distances.
+10 Implement A* Search to find an optimal route for a navigation system using actual path cost and heuristic
+distance.
+11 Compare BFS, DFS, UCS, Greedy Best-First Search and A* for finding routes in a transportation
+network.
+12 Solve a Cryptarithmetic Puzzle in which each letter represents a unique digit in a mathematical equation.
+13 Develop a Map Colouring solution to assign colours to neighbouring regions without assigning the same
+colour to adjacent regions.
+14 Implement Minimax for an AI player making strategic decisions in a two-player game such as Tic-Tac-
+Toe. 15 Implement Alpha-Beta Pruning to improve the decision-making efficiency of an AI player in a game tree.
+16 Develop truth tables to verify logical conditions used in a smart security system.
+17 Implement propositional reasoning to determine whether a student is eligible for a scholarship based on
+predefined conditions.
+18 Apply propositional resolution to derive a conclusion from a set of logical statements in a rule-based
+decision system.
+19 Represent knowledge about patients, symptoms and diseases using First-Order Logic predicates and
+quantifiers.
+20 Implement unification to match user queries with facts and rules in a knowledge-based system.
+21 Develop a forward-chaining system to infer suitable recommendations from a set of facts and rules in a
+medical advisory application.
+22 Develop a backward-chaining system to verify whether a customer is eligible for a particular loan based
+on predefined conditions.
+23 Develop an inductive learning model to predict whether a student will pass or fail based on previous
+academic records.
+24 Construct a Decision Tree to classify loan applicants as eligible or not eligible based on their financial
+attributes.
+25 Demonstrate Explanation-Based Learning by generalising a solution for a robot navigating through an
+obstacle-filled environment.
+26 Apply statistical learning methods to classify customer data and predict customer behaviour.
+27 Develop an Artificial Neural Network to classify handwritten digits or predict student performance.
+28 Implement a Reinforcement Learning agent to find an optimal path through a Grid World environment
+using rewards and penalties.
+29 Develop a Rule-Based Expert System to provide preliminary recommendations based on symptoms
+entered by a user.
+30 Develop a Prolog-based Expert System to recommend suitable career options based on student interests
+and skills.
+31 Construct a Semantic Network to represent relationships among people, organisations, departments and
+their roles.
+32 Develop a Frame-Based Knowledge Representation system to describe vehicles using attributes such as
+model, manufacturer, type and capacity.
+33 Develop a Production Rule System to automate decision-making in a smart traffic management
+application.
+34 Apply an Artificial Neural System to recognise patterns in an application such as handwritten character
+recognition.
+35 Develop an Integrated Expert System for a selected application, combining knowledge representation,
+inference mechanisms and production rules. 36 Implement Uninformed Search Strategies such as Breadth First Search (BFS) and Depth First Search
+(DFS) using Python to find solutions to a given problem.
+37 Implement Uniform Cost Search and compare its performance with BFS for solving pathfinding
+problems.
+38 Develop an AI-based problem-solving agent using the A* Search algorithm to identify the optimal path
+between two locations.
+39 Implement Greedy Best-First Search and A* Search algorithms using heuristic functions and compare
+their search performance.
+40 Implement Local Search Algorithms such as Hill Climbing and Simulated Annealing to solve
+optimization problems.
+41 Develop a Constraint Satisfaction Problem solver using the Backtracking algorithm for solving Sudoku
+puzzles or timetable scheduling problems.
+42 Implement the Minimax algorithm for decision-making in a two-player game such as Tic-Tac-Toe.
+43 Implement Alpha-Beta Pruning to optimize the Minimax algorithm and reduce the number of explored
+game states.
+44 Develop a logical agent using Propositional Logic to represent knowledge and perform logical inference.
+45 Implement First-Order Logic using Python to represent facts, relationships and rules for knowledge-based
+reasoning.
+46 Develop a rule-based inference system using Forward Chaining and Backward Chaining techniques to
+derive conclusions from a knowledge base.
+47 Implement a Decision Tree learning algorithm for classification and evaluate its performance using an
+appropriate dataset.
+48 Develop an Artificial Neural Network model for classification and prediction using a suitable dataset.
+49 Implement a Reinforcement Learning agent using the Q-Learning algorithm to learn optimal actions in a
+simulated environment.
+50 Design and develop a Rule-Based Expert System using knowledge representation, production rules and
+an inference engine to solve a real-world domain-specific problem.
